@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #10B981;
+  --color-primary-container: #064E3B;
+  --color-secondary: #34D399;
+  --color-secondary-container: #065F46;
+  --color-tertiary: #A7F3D0;
+  --color-error: #FF4444;
+  --color-background: #020605;
+  --color-surface: #060A09;
+  --color-surface-container: #0D1311;
+  --color-surface-container-high: #151C19;
+  --color-on-surface: #F0FDF4;
+  --color-on-surface-variant: #6EE7B7;
+  --color-outline: #2D4A3E;
+  --color-outline-variant: #1A2E26;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface-container-high/40 backdrop-blur-2xl border border-outline-variant/10 rounded-[2rem];
+  }
+  
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+}
